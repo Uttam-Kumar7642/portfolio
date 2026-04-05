@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <polygon points="50,5 95,27.5 95,72.5 50,95 5,72.5 5,27.5" fill="none" stroke="#00f5c4" stroke-width="4"/>
+  <text x="50" y="62" text-anchor="middle" font-family="monospace" font-size="32" fill="#00f5c4" font-weight="bold">UK</text>
+</svg>
